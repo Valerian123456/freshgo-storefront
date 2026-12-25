@@ -36,3 +36,11 @@ freshgo-storefront/
 ├── style.css
 └── README.md
 ```
+
+## Demo live & Rulare locală
+
+- **Demo live:** [Deschide FreshGo Storefront](https://valerian123456.github.io/freshgo-storefront/)
+
+Pentru rulare locală (fără instalări sau dependențe):
+1. Descarcă sau clonează acest repository pe calculator.
+2. Deschide fișierul `index.html` direct în browser.
